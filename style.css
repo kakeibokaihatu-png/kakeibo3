@@ -1,0 +1,30 @@
+body {
+    font-family: sans-serif;
+    max-width: 500px;
+    margin: 30px auto;
+  }
+  
+  input, select, button {
+    padding: 6px;
+    margin: 5px 0;
+  }
+  
+  button {
+    cursor: pointer;
+  }
+  
+  .income {
+    color: green;
+  }
+  
+  .expense {
+    color: red;
+  }
+  
+  .record {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  

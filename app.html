@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+    
+<head>
+  <meta charset="UTF-8">
+  <title>家計簿</title>
+</head>
+<body>
+
+  <h1>家計簿</h1>
+   <button id="logoutBtn">ログアウト</button>
+
+  <p id="welcome"></p>
+  <label>表示モード：</label>
+   <select id="viewMode">
+      <option value="monthly">月間</option>
+      <option value="yearly">年間</option>
+    </select>
+
+
+
+  <label>月を選択：</label>
+  <input type="month" id="monthPicker">
+
+  <hr>
+
+  <label>種類：</label>
+  <select id="type">
+    <option value="expense">支出</option>
+    <option value="income">収入</option>
+  </select>
+
+  <br><br>
+
+  <input type="number" id="amount" placeholder="金額">
+  <input type="text" id="memo" placeholder="メモ（任意）">
+
+  <select id="category"></select>
+
+  <button id="addBtn">追加</button>
+
+  <br><br>
+
+  <input type="text" id="newCategory" placeholder="カテゴリ追加">
+  <button id="addCategoryBtn">カテゴリ追加</button>
+
+  <hr>
+
+  <h2>履歴</h2>
+  <div id="expenseList"></div>
+
+  <h3 id="total"></h3>
+  
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
